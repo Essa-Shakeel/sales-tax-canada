@@ -1,0 +1,11 @@
+{
+  "features": [
+    "GST, HST, PST, RST and QST rates for all 13 provinces and territories",
+    "Adds tax to a list of prices, with a taxable flag on each line",
+    "Backs tax out of a tax-inclusive total",
+    "Each tax component rounded to the cent, with the total",
+    "Donut chart of the pre-tax amount and each tax component"
+  ],
+  "how": "Tax on a base is `base x rate` for each component, rounded to cents, and Quebec's QST applies to the same base as GST. Backing out uses `total / (1 + combined rate)` as the pre-tax price, and the tax is the total less that price.",
+  "topics": ["sales-tax", "hst", "gst", "canada", "personal-finance"]
+}

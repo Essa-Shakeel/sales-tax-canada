@@ -1,0 +1,14 @@
+{
+  "name": "sales-tax-canada",
+  "version": "1.0.0",
+  "description": "GST, HST, PST and QST for every province, forward and reverse.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/sales-tax-canada/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
